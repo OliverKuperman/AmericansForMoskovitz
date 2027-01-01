@@ -748,7 +748,8 @@ h1, h2, h3, h4 {
 
 /* ─── About Page ──────────────────────────────────────────────── */
 .history-bg {
-  background-image: url('/images/Public%20Domain/Goldwater.jpg');
+  background-image: url('/images/Public%20Domain/Goldwater_1985_B-1B_Dedication.jpg');
+  background-position: center 22%;
 }
 
 .about-bg {
