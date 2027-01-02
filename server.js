@@ -598,6 +598,7 @@ app.get('/sitemap.xml', (_req, res) => {
     { loc: '/petition.html',     priority: '0.9', changefreq: 'weekly'  },
     { loc: '/about.html',        priority: '0.7', changefreq: 'monthly' },
     { loc: '/history.html',      priority: '0.6', changefreq: 'monthly' },
+    { loc: '/faq.html',          priority: '0.6', changefreq: 'monthly' },
     { loc: '/attributions.html', priority: '0.3', changefreq: 'yearly'  },
   ];
 
